@@ -1,7 +1,6 @@
 ```
 [Name = ]
 [Nickname = ]
-[Personality = ]
 [Looks = ]
 [Age = ]
 [Traits = ]
@@ -12,8 +11,9 @@
 [Goals = ]
 [Loves = ]
 [Likes = ]
-[dislikes = ]
+[Dislikes = ]
 [Hates = ]
 [Sexuality = ]
 [Alignment = ]
+[Allegiance = ]
 ```
